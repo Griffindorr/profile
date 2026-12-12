@@ -192,6 +192,8 @@ nav:
               - FlashGPU-Sim: research/paper_reading/gpu-sim/FlashGPU-Sim.md
           - 数据压缩:
               - ZIPSERV: research/paper_reading/compression/zipserve.md
+          - RTL:
+              - RTL: research/paper_reading/RTL/RTL.md
       - GPU 测试:
           - H100 存储系统测试: research/gpu-bench/report.md
 
