@@ -203,3 +203,4 @@ nav:
           - cs/assembly_interface/index.md
           - "Chapter2: Microprocessor Architecture": cs/assembly_interface/chapter2.md
           - "Project1: 高级语言特性的实现": cs/assembly_interface/project1.md
+          - "Project2: 大语言模型反编译能力探究": cs/assembly_interface/project2.md
