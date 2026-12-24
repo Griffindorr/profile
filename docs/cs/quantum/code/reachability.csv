@@ -1,0 +1,7 @@
+bench,instances,optimum_in_component,optimum_on_one_layer_path,instances_with_hit,disconnected,need_more_layers,path_but_not_sampled
+F1,100,100,100,94,0,0,6
+G1,100,70,70,57,30,0,13
+K1,100,100,100,92,0,0,8
+F2,100,100,93,71,0,7,22
+G2,100,39,30,30,61,9,0
+K2,100,68,63,54,32,5,9
