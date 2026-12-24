@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344">
+  <style>
+  text { font-family: "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 12px; font-weight: 600; fill: #1E293B; }
+  .label { font-size: 11px; fill: #1E293B; }
+  .small { font-size: 9.5px; fill: #475569; }
+  .tiny { font-size: 8.5px; fill: #475569; }
+  .mono { font-family: "Menlo", "Consolas", monospace; font-size: 10px; fill: #0F172A; }
+  .badge { font-size: 10px; font-weight: 700; fill: #FFFFFF; }
+  .blue-box { fill: #DBEAFE; stroke: #1E3A8A; stroke-width: 1.4; rx: 5; }
+  .amber-box { fill: #FEF3C7; stroke: #B45309; stroke-width: 1.4; rx: 5; }
+  .green-box { fill: #D1FAE5; stroke: #047857; stroke-width: 1.4; rx: 5; }
+  .coral-box { fill: #FEE2E2; stroke: #B91C1C; stroke-width: 1.4; rx: 5; }
+  .slate-box { fill: #F8FAFC; stroke: #334155; stroke-width: 1.2; rx: 5; }
+  .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.2; rx: 6; }
+  .arrow { stroke: #334155; stroke-width: 1.4; fill: none; marker-end: url(#arr); }
+  .arrow-amber { stroke: #B45309; stroke-width: 1.5; fill: none; marker-end: url(#arrAmber); }
+  .arrow-blue { stroke: #1E3A8A; stroke-width: 1.5; fill: none; marker-end: url(#arrBlue); }
+  .dash { stroke: #64748B; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+</style>
+  
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+  </marker>
+  <marker id="arrAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#B45309"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1E3A8A"/>
+  </marker>
+</defs>
+
+  <rect x="0" y="0" width="880" height="344" fill="#FFFFFF"/>
+  
+  <rect x="16" y="14" width="848" height="316" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5" rx="4"/>
+  <rect x="16" y="14" width="295" height="30" fill="#1E3A8A" rx="2"/>
+  <text x="28" y="34" class="badge" style="font-size:12px;">Commutativity Decision Trees</text>
+  <text x="325" y="34" class="small">整理自笔记 note3 / note4: 单向转移算符与双向哈密顿量的对易判据</text>
+
+  <!-- Left Panel: Unidirectional T_u1, T_u2 -->
+  <rect x="34" y="58" width="320" height="254" class="panel"/>
+  <rect x="34" y="58" width="320" height="24" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="194" y="74" text-anchor="middle" class="subtitle">(a) 单向转移算符 T_{u1} 与 T_{u2}</text>
+
+  <!-- Root -->
+  <rect x="114" y="96" width="160" height="28" class="slate-box"/>
+  <text x="194" y="114" text-anchor="middle" class="small" style="font-weight:600;">比较 u1, u2 各比特位</text>
+
+  <!-- Level 1 branches -->
+  <path d="M 154 124 L 100 162" class="arrow"/>
+  <text x="108" y="141" text-anchor="middle" class="tiny">某一位同向</text>
+  <path d="M 234 124 L 270 162" class="arrow"/>
+  <text x="274" y="141" text-anchor="middle" class="tiny">无同向位</text>
+
+  <!-- Left leaf: commute -->
+  <rect x="56" y="164" width="88" height="32" class="green-box"/>
+  <text x="100" y="179" text-anchor="middle" class="small" style="font-weight:700; fill:#065F46;">对易 (i)</text>
+  <text x="100" y="191" text-anchor="middle" class="tiny">T1T2=T2T1=0</text>
+
+  <!-- Right intermediate -->
+  <rect x="206" y="164" width="128" height="28" class="slate-box"/>
+  <text x="270" y="182" text-anchor="middle" class="small" style="font-weight:600;">是否存在反向位?</text>
+
+  <!-- Level 2 branches -->
+  <path d="M 244 192 L 214 232" class="arrow"/>
+  <text x="210" y="213" text-anchor="middle" class="tiny">有反向</text>
+  <path d="M 296 192 L 316 232" class="arrow"/>
+  <text x="322" y="213" text-anchor="middle" class="tiny">无反向</text>
+
+  <!-- Leaves -->
+  <rect x="164" y="234" width="90" height="32" class="coral-box"/>
+  <text x="209" y="249" text-anchor="middle" class="small" style="font-weight:700; fill:#991B1B;">不对易 (ii)</text>
+  <text x="209" y="261" text-anchor="middle" class="tiny">[T1, T2] ≠ 0</text>
+
+  <rect x="266" y="234" width="76" height="32" class="green-box"/>
+  <text x="304" y="249" text-anchor="middle" class="small" style="font-weight:700; fill:#065F46;">对易 (iii)</text>
+  <text x="304" y="261" text-anchor="middle" class="tiny">正交独立</text>
+
+  <text x="194" y="294" text-anchor="middle" class="tiny">结论: 三条判据互斥且完备 (仅 ii 不对易)</text>
+
+  <!-- Right Panel: Bidirectional H_c(u1), H_c(u2) -->
+  <rect x="372" y="58" width="474" height="254" class="panel"/>
+  <rect x="372" y="58" width="474" height="24" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="609" y="74" text-anchor="middle" class="subtitle">(b) 双向哈密顿量 H_c(u) = T_u + T_-u 与 H_c(v) = T_v + T_-v</text>
+
+  <!-- Decision tree on left half of right panel -->
+  <rect x="444" y="96" width="150" height="28" class="slate-box"/>
+  <text x="519" y="114" text-anchor="middle" class="small" style="font-weight:600;">是否存在共同翻转位?</text>
+
+  <path d="M 480 124 L 424 156" class="arrow"/>
+  <text x="434" y="139" text-anchor="middle" class="tiny">无交集</text>
+  <path d="M 556 124 L 598 156" class="arrow"/>
+  <text x="598" y="139" text-anchor="middle" class="tiny">有交集</text>
+
+  <rect x="386" y="158" width="76" height="30" class="green-box"/>
+  <text x="424" y="177" text-anchor="middle" class="small" style="font-weight:700; fill:#065F46;">对易 (i)</text>
+
+  <rect x="526" y="158" width="144" height="28" class="slate-box"/>
+  <text x="598" y="176" text-anchor="middle" class="small" style="font-weight:600;">共同位方向是否一致?</text>
+
+  <path d="M 560 186 L 516 216" class="arrow"/>
+  <text x="518" y="201" text-anchor="middle" class="tiny">有同有反</text>
+  <path d="M 634 186 L 664 216" class="arrow"/>
+  <text x="676" y="201" text-anchor="middle" class="tiny">全同或全反</text>
+
+  <rect x="476" y="218" width="80" height="30" class="green-box"/>
+  <text x="516" y="237" text-anchor="middle" class="small" style="font-weight:700; fill:#065F46;">对易 (ii)</text>
+
+  <rect x="592" y="218" width="146" height="28" class="slate-box"/>
+  <text x="665" y="236" text-anchor="middle" class="small" style="font-weight:600;">是否存在单独翻转位?</text>
+
+  <path d="M 628 246 L 596 270" class="arrow"/>
+  <text x="596" y="261" text-anchor="middle" class="tiny">其余全0</text>
+  <path d="M 702 246 L 732 270" class="arrow"/>
+  <text x="738" y="261" text-anchor="middle" class="tiny">存在</text>
+
+  <rect x="556" y="272" width="80" height="28" class="green-box"/>
+  <text x="596" y="290" text-anchor="middle" class="small" style="font-weight:700; fill:#065F46;">对易 (iii)</text>
+
+  <rect x="688" y="272" width="90" height="28" class="coral-box"/>
+  <text x="733" y="290" text-anchor="middle" class="small" style="font-weight:700; fill:#991B1B;">不对易</text>
+
+  <!-- Crossing 4-path graph on far right -->
+  <rect x="706" y="96" width="124" height="106" class="slate-box"/>
+  <text x="768" y="112" text-anchor="middle" class="tiny" style="font-weight:700;">四条耦合路径</text>
+  <!-- Nodes -->
+  <circle cx="728" cy="136" r="11" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="728" y="139" text-anchor="middle" class="tiny">Tu</text>
+  <circle cx="728" cy="182" r="11" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="728" y="185" text-anchor="middle" class="tiny">T-u</text>
+  <circle cx="808" cy="136" r="11" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="808" y="139" text-anchor="middle" class="tiny">Tv</text>
+  <circle cx="808" cy="182" r="11" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="808" y="185" text-anchor="middle" class="tiny">T-v</text>
+  <!-- Edges -->
+  <line x1="739" y1="136" x2="797" y2="136" stroke="#B45309" stroke-width="1.6"/>
+  <text x="768" y="132" text-anchor="middle" class="tiny" style="fill:#B45309;">①</text>
+  <line x1="739" y1="182" x2="797" y2="182" stroke="#B45309" stroke-width="1.6"/>
+  <text x="768" y="194" text-anchor="middle" class="tiny" style="fill:#B45309;">④</text>
+  <line x1="738" y1="141" x2="798" y2="177" stroke="#047857" stroke-width="1.6"/>
+  <text x="780" y="156" text-anchor="middle" class="tiny" style="fill:#047857;">②</text>
+  <line x1="738" y1="177" x2="798" y2="141" stroke="#047857" stroke-width="1.6"/>
+  <text x="756" y="156" text-anchor="middle" class="tiny" style="fill:#047857;">③</text>
+
+</svg>
